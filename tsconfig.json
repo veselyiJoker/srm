@@ -1,0 +1,95 @@
+{
+  "compilerOptions": {
+    "target": "ES2017",
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "preserve",
+    "incremental": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "paths": {
+      "react": [
+        "./node_modules/@types/react"
+      ],
+      "@components": [
+        "./src/components"
+      ],
+      "@components/*": [
+        "./src/components/*"
+      ],
+      "@containers": [
+        "./src/containers"
+      ],
+      "@containers/*": [
+        "./src/containers/*"
+      ],
+      "@services": [
+        "./src/services"
+      ],
+      "@services/*": [
+        "./src/services/*"
+      ],
+      "@store": [
+        "./src/store"
+      ],
+      "@store/*": [
+        "./src/store/*"
+      ],
+      "@icons": [
+        "./src/components/icons"
+      ],
+      "@icons/*": [
+        "./src/components/icons/*"
+      ],
+      "@buttons": [
+        "./src/components/buttons"
+      ],
+      "@buttons/*": [
+        "./src/components/buttons/*"
+      ],
+      "@inputs": [
+        "./src/components/inputs"
+      ],
+      "@inputs/*": [
+        "./src/components/inputs/*"
+      ],
+      "@listboxes": [
+        "./src/components/listboxes"
+      ],
+      "@listboxes/*": [
+        "./src/components/listboxes/*"
+      ],
+      "@hooks": [
+        "./src/hooks"
+      ],
+      "@hooks/*": [
+        "./src/hooks/*"
+      ],
+      "@styles": [
+        "./src/styles"
+      ],
+      "@styles/*": [
+        "./src/styles/*"
+      ],
+      "@lib": [
+        "./src/lib"
+      ],
+      "@lib/*": [
+        "./src/lib/*"
+      ]
+    },
+  },
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
+  "exclude": ["node_modules"]
+}
